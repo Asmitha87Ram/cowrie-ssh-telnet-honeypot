@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+cowrie-env/
+venv/
+.env
+
+# Cowrie logs and runtime data
+var/log/
+var/run/
+var/lib/
+var/tmp/
+
+# Local configuration and backups
+etc/cowrie.cfg
+etc/cowrie.cfg.backup
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
